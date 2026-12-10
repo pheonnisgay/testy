@@ -1,1 +1,1 @@
-wss://simulation-key-afternoon-accommodation.trycloudflare.com/ws
+wss://pricing-gossip-scoring-brilliant.trycloudflare.com/ws
