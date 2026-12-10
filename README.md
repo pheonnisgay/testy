@@ -1,1 +1,1 @@
-wss://employee-les-filed-protocol.trycloudflare.com/ws
+wss://simulation-key-afternoon-accommodation.trycloudflare.com/ws
